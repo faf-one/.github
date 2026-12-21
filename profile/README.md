@@ -33,4 +33,4 @@ Or paste a public repo at **[context.faf.one](https://context.faf.one)**.
 
 On npm, PyPI, crates.io and Homebrew. **Every link, paper and listing: [faf.one/links](https://faf.one/links)**
 
-team@faf.one
+team@faf.one · [LinkedIn](https://www.linkedin.com/company/faf-one-inc/)
